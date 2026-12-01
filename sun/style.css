@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Manrope', 'Segoe UI', Tahoma, sans-serif;
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, nav a, .titulo {
+    font-family: 'Manrope', 'Segoe UI', Tahoma, sans-serif;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 72px;
+    padding: 0.8rem 2rem;
+    background: rgba(28, 78, 110, 0.96);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.6rem;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: rgb(247, 248, 248);
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.4rem;
+    width: 100%;
+    height: 2px;
+    background: #dff7ff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover {
+    color: #dff7ff;
+}
+
+nav a:hover::after {
+    transform: scaleX(1);
+}
+
+.titulo {
+    font-size: clamp(1.4rem, 2vw, 2rem);
+    color: #f4f4f4;
+    transition: color 0.3s ease;
+    text-transform: capitalize;
+    display: inline;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+}
+
+.titulo:hover {
+    color: #dff7ff;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 0.9rem;
+        padding: 1rem 1rem 1.2rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.7rem 1.2rem;
+    }
+}
+
+.pre {
+    background-color: #3f3f3f;
+    display: flex;
+    justify-content: space-between;
+}
+
+.pre p {
+    display: inline;
+}
+
+.pre a {
+    text-decoration: none;
+    color: rgb(251, 251, 252);
+    transition: 0.5s;
+    font-size: 12px;
+}
+
+.pre a:hover {
+    color: rgb(26, 41, 51);
+    transition: 0.1s;
+}
+
+.lingua img {
+    width: 20px;
+}
+
+.quem {
+    margin-top: 2rem;
+}
+
+.quem h1 {
+    text-transform: uppercase;
+}
+
+.quem p {
+    margin-top: 1rem;
+    color: #7a7777;
+}
+
+.img-container {
+    position: relative;
+    display: inline-block;
+    margin: 4rem 1rem;
+}
+
+.img-container img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    filter: brightness(20%);
+    transition: 0.5s;
+}
+
+.img-container:hover img {
+    filter: brightness(35%);
+}
+
+.texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #f4f4f4;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+footer {
+    width: 100%;
+    background: linear-gradient(180deg, #111827 0%, #1a1a1a 100%);
+    color: #d1d5db;
+    margin-top: 4rem;
+    box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 2rem;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.sun {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.sun a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.sun a:hover {
+    color: #7dd3fc;
+    text-decoration: none;
+}
+
+footer .titul {
+    color: #7dd3fc;
+    font-size: clamp(1.6rem, 2vw, 2.2rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.footer-info,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+}
+
+.footer-info h3,
+.footer-contact h3 {
+    color: #f3f4f6;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.footer-info p,
+.contactos a,
+.localizacao p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.contactos a {
+    display: block;
+    text-align: left;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contactos a:hover,
+.footer-info a:hover,
+.p2 a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
+.fim {
+    background-color: rgba(15, 23, 42, 0.9);
+    width: 100%;
+    padding: 1.25rem 1.5rem;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.p2 p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.p2 p a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.fim a,
+footer a {
+    color: #f4f4f4;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 1.25rem 1.5rem;
+    }
+
+    .sun,
+    .footer-info,
+    .footer-contact {
+        align-items: center;
+        text-align: center;
+    }
+
+    .contactos a {
+        text-align: center;
+    }
+
+    .fim {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+.wide {
+    height: 400px;
+    font-size: 4rem;
+    background: url('./images/wide.jpg') no-repeat;
+    color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Cursor */
+.cursor{
+    position: relative;
+    width: 24em;
+    margin: 0 auto;
+    border-right: 2px solid rgba(255,255,255,.75);
+    font-size: 30px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);    
+}
+/* Animation */
+.typewriter-animation {
+  animation: 
+    typewriter 5s steps(50) 1s 1 normal both, 
+    blinkingCursor 500ms steps(50) infinite normal;
+}
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blinkingCursor{
+  from { border-right-color: rgba(255,255,255,.75); }
+  to { border-right-color: transparent; }
+}
+
